@@ -1,0 +1,46 @@
+.container {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  padding: 70px 180px;
+  box-shadow: inset 0 -8px 8px -8px rgba(48, 48, 48, 0.3);
+}
+
+.heading {
+  font-family: "GaretBold";
+  color: var(--dark);
+}
+
+.description {
+  font-family: "Gotham";
+  font-size: var(--text-lg);
+  color: var(--dark);
+  text-align: center;
+}
+
+@media screen and (max-width: 1400px) {
+  .container {
+    padding: 40px 80px;
+  }
+}
+
+@media screen and (max-width: 1020px) {
+  .container {
+    padding: 40px 80px;
+  }
+}
+
+@media screen and (max-width: 780px) {
+  .container {
+    justify-items: start;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .description {
+    text-align: justify;
+  }
+  .container {
+    padding: 40px 10px;
+  }
+}

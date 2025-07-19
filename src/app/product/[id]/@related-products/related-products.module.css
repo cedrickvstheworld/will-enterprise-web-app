@@ -1,0 +1,13 @@
+
+.heading {
+  font-family: "GaretBold";
+  color: var(--dark);
+}
+
+#relatedProductSplide{
+
+}
+
+.relatedProductSplide {
+  /* empty – used only for scoped targeting */
+}

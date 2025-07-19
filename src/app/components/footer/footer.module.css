@@ -1,0 +1,64 @@
+.footerContainer {
+  font-family: "Garet";
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  padding-top: 70px;
+  padding-bottom: 70px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.groupA {
+  font-family: "Garet";
+  display: grid;
+  align-items: center;
+  justify-content: start;
+  gap: 50px;
+  grid-template-columns: repeat(2, auto);
+}
+
+.sectionA {
+  display: grid;
+  align-items: start;
+  justify-content: start;
+}
+
+.sectionA1 {
+  margin-top: 20px;
+  display: grid;
+  gap: 100px;
+  grid-template-columns: repeat(3, auto);
+}
+
+.sectionB {
+}
+
+@media screen and (max-width: 1400px) {
+  .footerContainer {
+  margin-bottom: 50px;
+}
+
+
+  .sectionA {
+    justify-content: center;
+  }
+
+  .groupA {
+    text-align: center;
+    width: 100%;
+    grid-template-columns: repeat(1, auto);
+  }
+
+  .sectionA1 {
+    grid-template-columns: repeat(1, auto);
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+
+  .groupA {
+  }
+
+}

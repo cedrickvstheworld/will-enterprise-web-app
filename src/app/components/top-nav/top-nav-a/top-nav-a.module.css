@@ -1,0 +1,50 @@
+.navbar {
+  background-color: var(--light);
+  height: 60px;
+}
+
+.navbarContainer {
+  display: grid;
+  padding: 10px 40px;
+  align-items: center;
+  justify-items: right;
+  height: 100%;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--dark);
+  background-color: var(--gray-light);
+  height: 30px;
+  border-radius: 5px;
+  width: 130px;
+  font-size: var(--text-sm);
+  text-rendering: geometricPrecision;
+}
+
+.navItem:hover {
+  color: var(--light);
+  background-color: var(--dark);
+}
+
+.search {
+  border-style: none;
+  outline-style: none;
+  color: var(--dark);
+  background-color: var(--gray-light);
+  border-radius: 20px;
+  padding: 0 30px;
+  width: 200px;
+  height: 30px;
+  font-size: var(--text-sm);
+}
+
+@media screen and (max-width: 900px) {
+  .navItem {
+    padding: 5 10px;
+    width: auto;
+  }
+}

@@ -1,0 +1,71 @@
+.productItemContainer {
+  padding: 70px 180px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  font-family: "GaretBold";
+  color: var(--dark);
+}
+
+.description {
+  font-family: "Gotham";
+  font-size: var(--text-lg);
+  color: var(--dark);
+  text-align: justify;
+}
+
+.itemContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  justify-items: start;
+  gap: 60px;
+}
+
+.itemContainerMobile {
+  display: grid;
+  align-items: start;
+  justify-items: start;
+}
+
+.heading {
+  font-family: "GaretBold";
+  color: var(--dark);
+}
+
+.description {
+  font-family: "Gotham";
+  font-size: var(--text-lg);
+  color: var(--dark);
+  text-align: justify;
+}
+
+@media screen and (max-width: 1400px) {
+  .productItemContainer {
+    padding: 40px 80px;
+  }
+
+  .itemContainer {
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+}
+
+
+
+@media screen and (max-width: 780px) {
+  .productItemContainer {
+    padding: 40px 20px;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .productItemContainer {
+    padding: 40px 10px;
+  }
+}

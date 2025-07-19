@@ -1,0 +1,74 @@
+.container {
+  display: grid;
+  align-items: center;
+  justify-items: start;
+  padding: 70px 180px;
+  box-shadow: inset 0 -8px 8px -8px rgba(48, 48, 48, 0.3);
+}
+
+.heading {
+  font-family: "GaretBold";
+  color: var(--dark);
+}
+
+.description {
+  font-family: "Gotham";
+  font-size: var(--text-lg);
+  color: var(--dark);
+  text-align: center;
+}
+
+
+.qaItemContainer {
+  width: 100%;
+}
+
+.qaLogo {
+  width: 100%;
+}
+
+.qaItem {
+  border-radius: 10px;
+  /* padding: 0 20px; */
+  width: 100%;
+  font-size: var(--text-lg);
+  background-color: var(--gray-lighter);
+}
+
+
+.itemContent {
+  background-color: var(--light);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border: 0.12rem solid;
+  border-color: var(--dark);
+  border-top: none;
+  padding: 20px;
+}
+
+@media screen and (max-width: 1400px) {
+  .container {
+    padding: 40px 80px;
+  }
+}
+
+@media screen and (max-width: 1020px) {
+  .container {
+    padding: 40px 80px;
+  }
+}
+
+@media screen and (max-width: 780px) {
+  .container {
+    justify-items: start;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .description {
+    text-align: justify;
+  }
+  .container {
+    padding: 40px 10px;
+  }
+}

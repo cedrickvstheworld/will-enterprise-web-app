@@ -1,0 +1,64 @@
+.container {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  padding: 70px 180px;
+  box-shadow: inset 0 -8px 8px -8px rgba(48, 48, 48, 0.3);
+}
+
+.heading {
+  font-family: "GaretBold";
+  color: var(--dark);
+}
+
+.description {
+  font-family: "Gotham";
+  font-size: var(--text-lg);
+  color: var(--dark);
+  text-align: center;
+}
+
+.card {
+  display: grid;
+  align-items: start;
+  justify-content: center;
+  background-color: var(--gray-lighter);
+  padding: 20px;
+  border-radius: 10px;
+  height: 230px;
+}
+
+.cardContent {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.5rem;
+  max-height: 170px;
+  -webkit-line-clamp: 6;
+}
+
+.localSplide {
+  /* empty – used only for scoped targeting */
+}
+
+@media screen and (max-width: 1400px) {
+  .container {
+    padding: 40px 80px;
+  }
+}
+
+@media screen and (max-width: 1020px) {
+  .container {
+    padding: 40px 80px;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .description {
+    text-align: justify;
+  }
+  .container {
+    padding: 40px 10px;
+  }
+}

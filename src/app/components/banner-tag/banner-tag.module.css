@@ -1,0 +1,16 @@
+.card {
+  background-color: var(--gray);
+  background-color: #929292cb;
+  color: var(--dark);
+  padding: 30px 50px;
+  border-radius: 10px;
+}
+
+.title {
+  font-family: "GaretBold";
+}
+
+.content {
+  font-family: "Gotham";
+  font-size: var(--text-xl);
+}
