@@ -5,11 +5,17 @@ interface IProduct {
   images: string[];
 }
 
+export interface IWhyChooseItem {
+  title: string;
+  content: string;
+}
+
 export interface ISolutionsProduct {
   id: string;
   name: string;
   descriptionA: string;
   descriptionB: string;
+  whyChoose?: IWhyChooseItem[]
   products: IProduct[];
 }
 
@@ -21,7 +27,7 @@ export interface ISolutionItem {
   description: string;
 }
 
-export const SOLUTIONS = [
+export const SOLUTIONS: ISolutionItem[] = [
   {
     id: "d8c7e3d9-9254-4f6e-b61d-43e3fbd38f76",
     name: "industries",
@@ -33,6 +39,30 @@ export const SOLUTIONS = [
           "Our STEEL product ranges includes steel coils, pipes, and beams, designed to meet stringent load-bearing and corrosion resistance requirements according to European, American or Chinese standards. Ideal for construction industry, oil and gas infrastructure, and manufacturing, our steel is certified, tested, and traceable—ensuring structural integrity and reliability at scale.",
         descriptionB:
           "Id corporis magni et consequatur harum 33 harum accusamus et quas autem. Ut quis nulla quo consequatur ipsam ea provident quam qui adipisci voluptatem hic aperiam dignissimos. Non blanditiis suscipit nam suscipit itaque qui optio sequi aut possimus unde id eligendi quia ut asperiores omnis?",
+        whyChoose: [
+          {
+            title: "Custom Steel Fabrication with Precision Engineering",
+            content:
+              "Our advanced steel fabrication facility combines cutting-edge technology with decades of metallurgical expertise. From complex stainless steel metal fabrication to standard fabricated sheet metal components, we deliver precision-engineered solutions that meet exact specifications while maintaining cost-effectiveness for projects of all scales.",
+          },
+          {
+            title: "Reliable Steel Solutions Supplier with Global Reach",
+            content:
+              "As a trusted steel solutions supplier, we maintain an extensive inventory of steel pipes, structural steel beams, stainless steel coil, and hot rolled steel coils. Our comprehensive steel supply network ensures consistent availability and competitive pricing, supporting construction and manufacturing projects with reliable delivery schedules worldwide.",
+          },
+          {
+            title:
+              "ISO-Certified Steel Manufacturer with International Standards",
+            content:
+              "Our steel factory operations meet stringent international quality standards, with advanced testing facilities ensuring every coil of steel and structural component exceeds performance expectations. Rigorous quality control processes guarantee consistent results for critical applications in oil & gas and infrastructure sectors.",
+          },
+          {
+            title:
+              "Factory-Direct Pricing with Worldwide Steel Export Services ",
+            content:
+              "Direct steel manufacturer pricing eliminates intermediary costs, delivering up to 30% savings on bulk orders. Our global logistics network provides seamless hot galvanized product delivery and specialized steel export services to over 25 countries, ensuring on-time project completion.",
+          },
+        ],
         products: [
           {
             id: "c3f2b546-cf45-4d1d-8fc2-11890f229c25",
@@ -91,6 +121,31 @@ export const SOLUTIONS = [
           "Our STEEL product ranges includes <b>steel coils, pipes, and beams</b>, designed to meet stringent load-bearing and corrosion resistance requirements according to European, American or Chinese standards. Ideal for construction industry, oil and gas infrastructure, and manufacturing, our steel is certified, tested, and traceable—ensuring structural integrity and reliability at scale.",
         descriptionB:
           "Id corporis magni et consequatur harum 33 harum accusamus et quas autem. Ut quis nulla quo consequatur ipsam ea provident quam qui adipisci voluptatem hic aperiam dignissimos. Non blanditiis suscipit nam suscipit itaque qui optio sequi aut possimus unde id eligendi quia ut asperiores omnis?",
+
+        whyChoose: [
+          {
+            title: "Custom Steel Fabrication with Precision Engineering",
+            content:
+              "Our advanced steel fabrication facility combines cutting-edge technology with decades of metallurgical expertise. From complex stainless steel metal fabrication to standard fabricated sheet metal components, we deliver precision-engineered solutions that meet exact specifications while maintaining cost-effectiveness for projects of all scales.",
+          },
+          {
+            title: "Reliable Steel Solutions Supplier with Global Reach",
+            content:
+              "As a trusted steel solutions supplier, we maintain an extensive inventory of steel pipes, structural steel beams, stainless steel coil, and hot rolled steel coils. Our comprehensive steel supply network ensures consistent availability and competitive pricing, supporting construction and manufacturing projects with reliable delivery schedules worldwide.",
+          },
+          {
+            title:
+              "ISO-Certified Steel Manufacturer with International Standards",
+            content:
+              "Our steel factory operations meet stringent international quality standards, with advanced testing facilities ensuring every coil of steel and structural component exceeds performance expectations. Rigorous quality control processes guarantee consistent results for critical applications in oil & gas and infrastructure sectors.",
+          },
+          {
+            title:
+              "Factory-Direct Pricing with Worldwide Steel Export Services ",
+            content:
+              "Direct steel manufacturer pricing eliminates intermediary costs, delivering up to 30% savings on bulk orders. Our global logistics network provides seamless hot galvanized product delivery and specialized steel export services to over 25 countries, ensuring on-time project completion.",
+          },
+        ],
         products: [
           {
             id: "c3f2b546-cf45-4d1d-8fc2-11890f229c25",
@@ -149,6 +204,31 @@ export const SOLUTIONS = [
           "Our STEEL product ranges includes steel coils, pipes, and beams, designed to meet stringent load-bearing and corrosion resistance requirements according to European, American or Chinese standards. Ideal for construction industry, oil and gas infrastructure, and manufacturing, our steel is certified, tested, and traceable—ensuring structural integrity and reliability at scale.",
         descriptionB:
           "Id corporis magni et consequatur harum 33 harum accusamus et quas autem. Ut quis nulla quo consequatur ipsam ea provident quam qui adipisci voluptatem hic aperiam dignissimos. Non blanditiis suscipit nam suscipit itaque qui optio sequi aut possimus unde id eligendi quia ut asperiores omnis?",
+
+        whyChoose: [
+          {
+            title: "Custom Steel Fabrication with Precision Engineering",
+            content:
+              "Our advanced steel fabrication facility combines cutting-edge technology with decades of metallurgical expertise. From complex stainless steel metal fabrication to standard fabricated sheet metal components, we deliver precision-engineered solutions that meet exact specifications while maintaining cost-effectiveness for projects of all scales.",
+          },
+          {
+            title: "Reliable Steel Solutions Supplier with Global Reach",
+            content:
+              "As a trusted steel solutions supplier, we maintain an extensive inventory of steel pipes, structural steel beams, stainless steel coil, and hot rolled steel coils. Our comprehensive steel supply network ensures consistent availability and competitive pricing, supporting construction and manufacturing projects with reliable delivery schedules worldwide.",
+          },
+          {
+            title:
+              "ISO-Certified Steel Manufacturer with International Standards",
+            content:
+              "Our steel factory operations meet stringent international quality standards, with advanced testing facilities ensuring every coil of steel and structural component exceeds performance expectations. Rigorous quality control processes guarantee consistent results for critical applications in oil & gas and infrastructure sectors.",
+          },
+          {
+            title:
+              "Factory-Direct Pricing with Worldwide Steel Export Services ",
+            content:
+              "Direct steel manufacturer pricing eliminates intermediary costs, delivering up to 30% savings on bulk orders. Our global logistics network provides seamless hot galvanized product delivery and specialized steel export services to over 25 countries, ensuring on-time project completion.",
+          },
+        ],
         products: [
           {
             id: "c3f2b546-cf45-4d1d-8fc2-11890f229c25",
@@ -501,7 +581,7 @@ export const SOLUTIONS = [
   },
 ];
 
-export const findProductById = (id: string) => {
+export const findProductById = (id: string): ISolutionsProduct | null | undefined => {
   const allProducts = [];
   for (const i in SOLUTIONS) {
     for (const ii in SOLUTIONS[i].solutions) {

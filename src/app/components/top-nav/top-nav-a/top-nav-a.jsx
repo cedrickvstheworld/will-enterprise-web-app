@@ -48,7 +48,7 @@ export default function TopNavA() {
         </div>
         <div ref={hamburgerRef} className="lg:hidden absolute right-3">
           <button
-            className="text-white focus:outline-none"
+            className="text-dark focus:outline-none"
             onClick={() => setIsOpen(!isOpen)}
           >
             {/* Hamburger Icon */}

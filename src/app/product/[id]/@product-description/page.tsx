@@ -11,7 +11,7 @@ export default function ProductDescription({
     <div className={styles.productDescriptionContainer}>
       <div className={styles.videoDescriptionContainer}>
         <video
-          className={`rounded-xl ${styles.video}`}
+          className={`${styles.video}`}
           controls
           muted
           loop
@@ -21,13 +21,10 @@ export default function ProductDescription({
         </video>
       </div>
       <div className="space-y-5">
-        <h1 className={`text-2xl ${styles.heading}`}>
+        {/* <h1 className={`text-2xl text-center ${styles.heading}`}>
           Introduction and Explanation
-        </h1>
+        </h1> */}
         <p className={styles.description}>{description}</p>
-        <div className={`text-right md:text-left ${styles.bannerBtns}`}>
-          <button className="btnInfo">Get a Quote</button>
-        </div>
       </div>
     </div>
   );

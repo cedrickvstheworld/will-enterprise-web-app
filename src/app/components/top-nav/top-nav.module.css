@@ -8,19 +8,31 @@
   background-position: right;
   background-repeat: no-repeat;
   height: 100%;
-  width: 200px;
+  width: 170px;
   position: absolute;
   z-index: 1;
   top: 50%;
   transform: translateY(-50%);
   left: 50px;
+  text-rendering: geometricPrecision;
 }
 
-@media screen and (max-width: 1550px) {
+@media screen and (max-width: 1330px) {
+  .navSContainer {
+    right: 5;
+  }
+
   .navLogoContainer {
     position: block;
-    top: 30;
+    top: 40;
     left: 5;
     width: 165px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .navLogoContainer {
+    top: 30;
+    display: block;
   }
 }

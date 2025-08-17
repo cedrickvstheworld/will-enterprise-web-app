@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
-import SolutionsItem, { ISolutionItem } from "./solutions-item";
+import SolutionsItem from "./solutions-item";
 import styles from "./solutions.module.css";
-import { SOLUTIONS } from "@/utils/services/products";
+import { ISolutionItem, SOLUTIONS } from "@/utils/services/products";
 
 export default function Solutions() {
   const [solutions, setSolutions] = useState<ISolutionItem[]>([]);

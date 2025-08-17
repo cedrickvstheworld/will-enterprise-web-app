@@ -18,6 +18,20 @@
   text-align: center;
 }
 
+.whyChooseItemsContainer {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.whyChooseItem {
+  background-color: var(--gray-lighter);
+  padding: 50px;
+  height: 100%;
+}
+
 @media screen and (max-width: 1400px) {
   .container {
     padding: 40px 80px;
@@ -28,9 +42,20 @@
   .container {
     padding: 40px 80px;
   }
+
+  .whyChooseItem {
+    background-color: var(--gray-lighter);
+    padding: 30px;
+  }
+  .whyChooseItemsContainer {
+    gap: 20px;
+  }
 }
 
 @media screen and (max-width: 780px) {
+  .whyChooseItemsContainer {
+    grid-template-columns: repeat(1, 1fr);
+  }
   .container {
     justify-items: start;
   }

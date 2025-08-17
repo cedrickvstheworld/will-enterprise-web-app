@@ -1,4 +1,4 @@
-import { findProductById } from "@/utils/services/products";
+import { findProductById, ISolutionsProduct } from "@/utils/services/products";
 import ProductBanner from "./@product-banner/page";
 import ProductDescription from "./@product-description/page";
 import ProductItem from "./@product-items/page";
@@ -7,7 +7,7 @@ import ShippingAndLogistics from "@/app/components/shipping-and-logistics/page";
 import CertificationsAndRatings from "@/app/components/certifications-and-ratings/page";
 import QAndA from "./@q-and-a/page";
 import RelatedProducts from "./@related-products/page";
-import styles from "./product.module.css"
+import styles from "./product.module.css";
 
 interface ProductPageProps {
   params: { id: string };
@@ -15,7 +15,7 @@ interface ProductPageProps {
 
 export default async function Product({ params }: ProductPageProps) {
   const { id } = await params;
-  let product = {
+  let product: ISolutionsProduct = {
     name: "accusantium. Est totam officiis ut nemo sunt ex corporis nihil ad illum galisum",
     id: "ea4d1264-5f89-4701-a8a5-2193d2c4641a",
     descriptionA:
@@ -56,13 +56,18 @@ export default async function Product({ params }: ProductPageProps) {
 
   // set placeholders if no product for failsafe render
   if (!product) {
+    return (
+    <div>
+      product not found
+    </div>
+    );
   }
   return (
     <div>
       <ProductBanner product={product} />
       <ProductDescription id={id} description={product.descriptionB} />/
       <ProductItem items={product.products} />
-      <WhyChooseWill />
+      {product.whyChoose ? <WhyChooseWill whyChoose={product.whyChoose} /> : null}
       <ShippingAndLogistics />
       <CertificationsAndRatings />
       <QAndA />

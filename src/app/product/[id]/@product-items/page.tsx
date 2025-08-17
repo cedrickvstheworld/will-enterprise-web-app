@@ -14,7 +14,7 @@ const itemDescription = (name: string, description: string) => {
       <h1 className={`text-2xl ${styles.heading}`}>{name}</h1>
       <p className={styles.description}>{description}</p>
       <div className={`text-right md:text-left ${styles.bannerBtns}`}>
-        <button className="btnPrimary">Learn More</button>
+        <button className="btnInfo">Learn More</button>
       </div>
     </div>
   );
@@ -27,7 +27,7 @@ const itemMobileComponent = (name: string, description: string, images: string[]
       <Images images={images} />
       <p className={styles.description}>{description}</p>
       <div className={`text-right md:text-left ${styles.bannerBtns}`}>
-        <button className="btnPrimary">Learn More</button>
+        <button className="btnInfo">Learn More</button>
       </div>
     </div>
   );

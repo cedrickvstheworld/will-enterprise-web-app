@@ -1,13 +1,13 @@
 .video {
-  width: 720px;
+  width: 100vw;
 }
 
 .productDescriptionContainer {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  /* grid-template-columns: repeat(2, 1fr); */
   gap: 20px;
   align-items: center;
-  justify-items: start;
+  justify-items: center;
   padding: 70px 180px;
 }
 
@@ -24,9 +24,9 @@
 }
 
 @media screen and (max-width: 1700px) {
-  .video {
+  /* .video {
     width: 550px;
-  }
+  } */
 }
 
 @media screen and (max-width: 1400px) {

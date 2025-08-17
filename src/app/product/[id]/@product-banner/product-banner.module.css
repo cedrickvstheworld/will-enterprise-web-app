@@ -3,8 +3,14 @@
 }
 
 .productBannerHeading {
-  background-color: rgb(88, 88, 88);
-  height: 700px;
+  /* background-image: url("../../../../../public/images/banner-bg.png"); */
+  background-color: rgb(80, 80, 80);
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 80vh;
   display: grid;
   align-items: start;
   padding: 20px 70px;
@@ -46,23 +52,61 @@
   gap: 10px;
 }
 
+.productBannerFooterMobile {
+  display: none;
+  background-color: var(--dark);
+  color: var(--light);
+  /* grid-template-columns: 1fr 1fr; */
+  padding: 20px;
+  font-size: var(--text-lg);
+  gap: 10px;
+}
+
+.bannerFooterCertificationsMobile {
+  /* text-align: right;
+  justify-items: right; */
+  align-items: center;
+  display: grid;
+  grid-template-columns: 15fr 1fr;
+  gap: 10px;
+}
+
 @media screen and (max-width: 1400px) {
+  .bannerDesciptionWrapper {
+    width: 550px;
+  }
+  .productBannerHeading {
+    padding: 40px 40px;
+  }
   .productBannerDescription {
-    padding: 50px 80px;
+    font-size: var(--text-lg);
   }
 }
 
 @media screen and (max-width: 780px) {
-  .productBannerDescription {
+  .bannerDesciptionWrapper {
+    width: 100%;
+  }
+  .productBannerFooter {
+    display: none;
+  }
+  .productBannerFooterMobile {
+    display: grid;
+  }
+  .productBannerHeading {
     padding: 20px;
+    height: 50vh;
+  }
+  .productBannerDescription {
+    text-align: justify;
+    font-size: var(--text-md);
   }
 }
 
 @media screen and (max-width: 580px) {
-  .productBannerDescription {
-    padding: 10px;
+  .productBannerHeading {
+    height: 100%;
   }
-
   .productBannerFooter {
     padding: 10px;
   }
