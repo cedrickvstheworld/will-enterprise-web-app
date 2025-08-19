@@ -54,12 +54,15 @@
   border-style: none;
   outline-style: none;
   color: var(--dark);
-  background-color: var(--gray-light);
-  border-radius: 20px;
-  padding: 0 30px;
+  /* background-color: var(--gray-light); */
+  /* border-radius: 20px; */
+  padding: 0 18px;
   width: 200px;
   height: 30px;
   font-size: var(--text-sm);
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: var(--gray);
 }
 
 

@@ -133,13 +133,10 @@
   .solutionsContainer {
     margin-top: 40px;
     align-items: start;
-  }
-
-  .solutionsContainer {
     padding-left: 10px;
     padding-right: 10px;
   }
-
+  
   .heading,
   .description {
     text-align: justify;

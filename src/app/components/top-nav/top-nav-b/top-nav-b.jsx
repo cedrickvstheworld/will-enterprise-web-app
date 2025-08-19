@@ -61,7 +61,7 @@ export default function TopNavB() {
           <FontAwesomeIcon
             icon={faSearch}
             style={{ color: "var(--dark)" }}
-            className="relative inset-y-0 left-6 flex items-center pointer-events-none"
+            className="relative inset-y-0 left-3 flex items-center pointer-events-none"
           />
           <input className={styles.search} placeholder="Search" />
         </div>

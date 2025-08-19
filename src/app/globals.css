@@ -8,7 +8,7 @@
   --gray-darker: #303030;
   --light: #ffffff;
   --dark: #000000;
-  --primary: #d6fb43;
+  --primary: #000000;
 
   --text-sm: 0.875rem;
   --text-md: 1rem;
@@ -26,11 +26,12 @@ body {
 
 .btnPrimary {
   color: var(--dark);
-  background-color: var(--primary);
+  background-color: var(--light);
   cursor: pointer;
   font-family: "Gotham";
-  padding: 10px 20px;
-  font-size: var(--text-xl);
+  padding: 10px 50px;
+  font-size: var(--text-sm);
+  border-radius: 5px;
 }
 .btnPrimary:hover {
   color: var(--light);
@@ -42,8 +43,9 @@ body {
   background-color: var(--dark);
   cursor: pointer;
   font-family: "Gotham";
-  padding: 10px 20px;
-  font-size: var(--text-xl);
+  padding: 10px 50px;
+  font-size: var(--text-sm);
+  border-radius: 5px;
 }
 .btnInfo:hover {
   color: var(--light);
@@ -54,5 +56,10 @@ body {
 @media screen and (max-width: 800px) {
   .mobile-btn {
     text-align: right;
+  }
+
+
+  .btnPrimary, .btnInfo {
+    padding: 10px 20px;
   }
 }

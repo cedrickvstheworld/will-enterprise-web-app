@@ -1,0 +1,51 @@
+.companyStoryContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 70px;
+  width: 100%;
+  padding-left: 180px;
+  padding-right: 180px;
+}
+
+.description {
+  margin-top: 10px;
+  text-align: center;
+  font-family: "Gotham";
+  font-size: var(--text-lg);
+  color: var(--dark);
+}
+
+@media screen and (max-width: 1400px) {
+  .companyStoryContainer {
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .companyStoryContainer {
+    padding-left: 100px;
+    padding-right: 100px;
+    align-items: start;
+  }
+
+  .heading, .description {
+    text-align: justify;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .companyStoryContainer {
+    margin-top: 40px;
+    align-items: start;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .heading,
+  .description {
+    text-align: justify;
+  }
+}

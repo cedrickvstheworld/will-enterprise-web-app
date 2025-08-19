@@ -9,9 +9,13 @@
 }
 
 .bannerDescriptionContainer {
-  width: max-content;
   height: max-content;
-  padding: 60px;
+  display: grid;
+  width: 100%;
+  justify-items: center;
+  text-align: center;
+  align-items: center;
+  /* padding: 60px; */
   padding-top: 80px;
 }
 
@@ -27,7 +31,7 @@
   position: absolute;
   width: 100%;
   z-index: -1;
-  background-image: url("../../../public/images/banner-bg.png");
+  background-image: url("../../../public/images/pexels-pattvielma-1474993.jpg");
   background-size: cover;
   background-position: center;
   overflow: hidden;
@@ -36,22 +40,28 @@
 }
 
 .heading {
+  color: rgba(255, 255, 255, 0.877);
   font-family: "GaretBold";
+  font-size: 50px;
 }
 
 .p {
+  color: rgba(255, 255, 255, 0.877);
   font-family: "Gotham";
-  font-size: var(--text-xl);
+  font-weight: bold;
+  font-size: var(--text-md);
 }
 
 .bannerBtns {
-  margin-top: 40px;
+  margin-top: 10px;
   display: flex;
 }
 
 .bannerFooter {
+  position: absolute;
+  bottom: 0;
   display: flex;
-  background-color: var(--dark);
+  background-color: rgba(0, 0, 0, 0.397);
   width: 100%;
   height: 80px;
   align-items: center;
@@ -98,12 +108,12 @@
     padding: 0 20px;
   }
 
-  .bannerDescriptionContainer {
+  /* .bannerDescriptionContainer {
     width: max-content;
     height: max-content;
     padding: 20px;
     padding-top: 40px;
-  }
+  } */
 }
 
 @media screen and (max-width: 1024px) {
@@ -113,9 +123,21 @@
   }
 
   .bannerDescriptionContainerMobile {
-    padding: 100px;
-    padding-top: 100px;
+    /* padding: 100px;
+    padding-top: 100px; */
+    padding-left: 100px;
+    padding-right: 100px;
+    text-align: center;
     display: block;
+  }
+
+  .heading {
+    color: var(--dark);
+  }
+
+  .p {
+    color: var(--dark);
+    font-weight: normal;
   }
 
   .bannerDescriptionContainer {
