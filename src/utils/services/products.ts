@@ -283,7 +283,7 @@ export const SOLUTIONS: ISolutionItem[] = [
     ],
     descriptionHeader: '"Powering factories, Driving Progress"',
     description:
-      "WILL INDUSTRIES offers specialized industrial solutions for manufacturers across a range of industries, including construction, transportation, oil and gas, green energy, mining, and glass and metal transformation.",
+      "Industrial Solutions for Manufacturers & Contractors",
   },
   {
     id: "d8c7e3d9-9254-4f6e-b61d-43e3fbd38f76",
@@ -534,14 +534,14 @@ export const SOLUTIONS: ISolutionItem[] = [
     ],
     descriptionHeader: '"Powering factories, Driving Progress"',
     description:
-      "WILL INDUSTRIES offers specialized industrial solutions for manufacturers across a range of industries, including construction, transportation, oil and gas, green energy, mining, and glass and metal transformation.",
+      "Construction Solutions for Developers",
   },
   {
     id: "d8c7e3d9-9254-4f6e-b61d-43e3fbd38f76",
     name: "homes",
     solutions: [
       {
-        name: "accusantium. Est totam officiis ut nemo sunt ex corporis nihil ad illum galisum",
+        name: "Modular Homes",
         id: "ea4d1264-5f89-4701-a8a5-2193d2c4641a",
         descriptionA:
           "Our STEEL product ranges includes steel coils, pipes, and beams, designed to meet stringent load-bearing and corrosion resistance requirements according to European, American or Chinese standards. Ideal for construction industry, oil and gas infrastructure, and manufacturing, our steel is certified, tested, and traceable—ensuring structural integrity and reliability at scale.",
@@ -577,7 +577,7 @@ export const SOLUTIONS: ISolutionItem[] = [
     ],
     descriptionHeader: '"Powering factories, Driving Progress"',
     description:
-      "WILL INDUSTRIES offers specialized industrial solutions for manufacturers across a range of industries, including construction, transportation, oil and gas, green energy, mining, and glass and metal transformation.",
+      "Large Scale Affordable Housing Solutions for Everyone",
   },
 ];
 
