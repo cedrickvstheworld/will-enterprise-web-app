@@ -7,47 +7,29 @@ import {
   faInstagram,
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
+import Link from "next/link";
 
 export default function Footer() {
   return (
     <div className={styles.footerContainer}>
       <div className={styles.groupA}>
-        <div className={styles.sectionA}>
-          <div>
-            <img
-              src="/images/will-build-logo.png" // or an external URL
-              alt="Profile picture"
-              width={180}
-              height={180}
-            />
-          </div>
-          <div className={styles.sectionA1}>
-            <div className="space-y-2">
-              <div>lorem</div>
-              <div>dudeson</div>
-              <div>vladiboy</div>
-            </div>
-            <div className="space-y-2">
-              <div>contact us</div>
-              <div>privacy policy</div>
-              <div>cookie policy</div>
-            </div>
-            <div className="space-y-2">
-              <div>contact us</div>
-              <div>privacy policy</div>
-              <div>cookie policy</div>
-            </div>
-          </div>
-        </div>
-        <div className={`${styles.sectionB}`}>
-          <div>
-            <h6>
-              "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet,
-              consectetur, adipisci velit..."
-            </h6>
-          </div>
-          <div>vlad di boy</div>
-        </div>
+        <ul className="space-y-5 lg:space-y-0 lg:flex justify-center items-center space-x-8">
+          <li>
+            <Link className={styles.footerLinks} href={``} >About Us</Link>
+          </li>
+          <li>
+            <Link className={styles.footerLinks} href={``} >Contact Will Enterprise</Link>
+          </li>
+          <li>
+            <Link className={styles.footerLinks} href={``} >After Sales Support</Link>
+          </li>
+          <li>
+            <Link className={styles.footerLinks} href={``} >Web Term of Use</Link>
+          </li>
+          <li>
+            <Link className={styles.footerLinks} href={``} >Privacy Policy</Link>
+          </li>
+        </ul>
       </div>
       <div className="mt-15 flex justify-center space-x-4">
         <a>
@@ -85,6 +67,16 @@ export default function Footer() {
             style={{ color: "var(--gray-dark)" }}
           />
         </a>
+      </div>
+      <div className="mt-8">
+        <ul className="space-y-5 lg:space-y-0 lg:flex space-x-10">
+          <li>
+            &copy; 2025 Will Enterprise. All rights reserved.
+          </li>
+          <li>
+            Factory located in Shandong, China. Find our rep. offices in  Hong Kong - Singapore - Kazakhstan - United Arab Emirates - Spain - Mexico - Colombia
+          </li>
+        </ul>
       </div>
     </div>
   );

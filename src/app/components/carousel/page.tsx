@@ -15,12 +15,14 @@ export default function Carousel({
     if (!splideRef.current) return;
     const splide = new Splide(splideRef.current, {
       perPage: 2,
+      drag: 'free',
+      padding: '5rem',
       rewind: true,
       gap: "2rem",
-      autoplay: true,
-      interval: 3000, // interval between scrolls (ms)
-      pauseOnHover: true,
-      pauseOnFocus: false,
+      // autoplay: true,
+      // interval: 3000, // interval between scrolls (ms)
+      // pauseOnHover: true,
+      // pauseOnFocus: false,
       arrows: false,
       breakpoints: {
         1250: {
@@ -29,6 +31,7 @@ export default function Carousel({
         },
         1000: {
           perPage: 2,
+          padding: '0',
         },
         700: {
           perPage: 1, // mobile
@@ -37,6 +40,9 @@ export default function Carousel({
       },
     });
     splide.mount();
+    return () => {
+      splide.destroy()
+    };
   }, []);
 
   return (
@@ -49,7 +55,7 @@ export default function Carousel({
           <ul className="splide__list">
             {images.map((url, i) => (
               <li key={i} className="splide__slide">
-                <div className="h-90 xl:h-165 overflow-hidden flex items-center justify-center">
+                <div className="h-90 xl:h-145 overflow-hidden flex items-center justify-center">
                   <img
                     src={url}
                     alt={`Slide ${i + 1}`}

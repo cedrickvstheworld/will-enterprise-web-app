@@ -3,18 +3,20 @@
   display: grid;
   align-items: center;
   justify-content: center;
+  margin-top: 100px;
   padding-top: 70px;
   padding-bottom: 70px;
   padding-left: 20px;
   padding-right: 20px;
+  background-color: var(--gray-lighter);
 }
 
 .groupA {
   font-family: "Garet";
   display: grid;
+  width: 100%;
   align-items: center;
-  justify-content: start;
-  gap: 50px;
+  justify-content: center;
   grid-template-columns: repeat(2, auto);
 }
 
@@ -22,6 +24,10 @@
   display: grid;
   align-items: start;
   justify-content: start;
+}
+
+.footerLinks:hover {
+  color: var(--gray-dark);
 }
 
 .sectionA1 {
@@ -35,11 +41,6 @@
 }
 
 @media screen and (max-width: 1400px) {
-  .footerContainer {
-  margin-bottom: 50px;
-}
-
-
   .sectionA {
     justify-content: center;
   }

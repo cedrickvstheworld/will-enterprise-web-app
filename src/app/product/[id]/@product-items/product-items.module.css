@@ -1,8 +1,9 @@
 .productItemContainer {
-  padding: 70px 180px;
+  padding: 10px 180px;
   display: grid;
   justify-content: center;
   align-items: center;
+  margin-bottom: 40px;
 }
 
 .heading {
@@ -12,7 +13,7 @@
 
 .description {
   font-family: "Gotham";
-  font-size: var(--text-lg);
+  font-size: var(--text-md);
   color: var(--dark);
   text-align: justify;
 }
@@ -31,17 +32,6 @@
   justify-items: start;
 }
 
-.heading {
-  font-family: "GaretBold";
-  color: var(--dark);
-}
-
-.description {
-  font-family: "Gotham";
-  font-size: var(--text-lg);
-  color: var(--dark);
-  text-align: justify;
-}
 
 @media screen and (max-width: 1400px) {
   .productItemContainer {

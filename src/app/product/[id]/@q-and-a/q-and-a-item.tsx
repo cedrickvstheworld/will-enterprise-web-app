@@ -43,7 +43,7 @@ export default function QAItem({ props }: { props: IQAItem }) {
             open ? "max-h-auto" : "max-h-0"
           }`}
         >
-          <div className="text-lg pb-5">
+          <div className="text-md pb-5">
             <p>{props.answer}</p>
           </div>
         </div>

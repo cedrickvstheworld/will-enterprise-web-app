@@ -3,8 +3,8 @@
 }
 
 .productBannerHeading {
-  /* background-image: url("../../../../../public/images/banner-bg.png"); */
-  background-color: rgb(80, 80, 80);
+  background-image: url("../../../../../public/images/pexels-pattvielma-1474993.jpg");
+  /* background-color: rgb(80, 80, 80); */
   background-size: cover;
   background-position: center;
   overflow: hidden;
@@ -19,15 +19,16 @@
 }
 
 .productBannerDescription {
+  color: rgba(255, 255, 255, 0.877);
   font-family: "Gotham";
-  font-size: var(--text-xl);
-  color: var(--light);
-  text-align: left;
+  font-weight: bold;
+  font-size: var(--text-md);
 }
 
 .heading {
+  color: rgba(255, 255, 255, 0.877);
   font-family: "GaretBold";
-  color: var(--light);
+  font-size: 50px;
 }
 
 .productBannerFooter {

@@ -24,7 +24,6 @@ export default function ProductDescription({
         {/* <h1 className={`text-2xl text-center ${styles.heading}`}>
           Introduction and Explanation
         </h1> */}
-        <p className={styles.description}>{description}</p>
       </div>
     </div>
   );

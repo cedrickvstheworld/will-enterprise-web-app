@@ -6,8 +6,10 @@ import WhyChooseWill from "@/app/components/why-choose-will/page";
 import ShippingAndLogistics from "@/app/components/shipping-and-logistics/page";
 import CertificationsAndRatings from "@/app/components/certifications-and-ratings/page";
 import QAndA from "./@q-and-a/page";
-import RelatedProducts from "./@related-products/page";
 import styles from "./product.module.css";
+import CompanyStory from "@/app/components/company-story/page";
+import Carousel from "@/app/components/carousel/page";
+import { FACILITIES_IMAGES } from "@/utils/constants";
 
 interface ProductPageProps {
   params: { id: string };
@@ -65,14 +67,21 @@ export default async function Product({ params }: ProductPageProps) {
   return (
     <div>
       <ProductBanner product={product} />
+            <CompanyStory content={<p className="mt-[10px] text-justify lg:text-center font-[Gotham] text-[var(--dark)]">
+              Will Enterprise delivers a comprehensive portfolio of high-performance aluminum products, including<br></br>
+              profiles, bars, coils, sheets, and plates. Engineered for precision and durability, our aluminum solutions offer<br></br>
+              superior strength-to-weight ratios, exceptional corrosion resistance, and infinite recyclability.
+            </p>} />
       <ProductDescription id={id} description={product.descriptionB} />/
       <ProductItem items={product.products} />
       {product.whyChoose ? <WhyChooseWill whyChoose={product.whyChoose} /> : null}
       <ShippingAndLogistics />
       <CertificationsAndRatings />
       <QAndA />
-      <RelatedProducts />
-      <div className={styles.footerDivider}></div>
+      <Carousel
+        images={FACILITIES_IMAGES}
+        title="Related Products"
+      />
     </div>
   );
 }

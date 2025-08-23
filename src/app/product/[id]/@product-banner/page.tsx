@@ -23,7 +23,7 @@ export default function ProductBanner({
             dangerouslySetInnerHTML={{ __html: product.descriptionA }}
           />
           <div className={`mt-5 lg:mt-10 text-right md:text-left ${styles.bannerBtns}`}>
-            <button className="btnPrimary">Get Custom Quote</button>
+            <button className="btnInfo">Get Custom Quote</button>
           </div>
         </div>
         <div className={styles.productBannerFooter}>

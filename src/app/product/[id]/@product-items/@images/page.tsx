@@ -26,7 +26,7 @@ export default function Images({ images }: { images: string[] }) {
           <ul className="splide__list">
             {images.map((url, i) => (
               <li key={i} className="splide__slide">
-                <div className="h-60 md:h-80 2xl:h-100 overflow-hidden flex items-center justify-center">
+                <div className="h-100 md:h-150 lg:h-120 2xl:h-150 overflow-hidden flex items-center justify-center">
                   <img
                     src={url}
                     alt={`Slide ${i + 1}`}

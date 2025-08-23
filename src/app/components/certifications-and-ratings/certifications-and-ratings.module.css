@@ -13,7 +13,7 @@
 
 .description {
   font-family: "Gotham";
-  font-size: var(--text-lg);
+  font-size: var(--text-md);
   color: var(--dark);
   text-align: center;
 }
@@ -36,6 +36,9 @@
   line-height: 1.5rem;
   max-height: 170px;
   -webkit-line-clamp: 6;
+  font-family: "Gotham";
+  font-size: var(--text-md);
+  color: var(--dark);
 }
 
 .localSplide {

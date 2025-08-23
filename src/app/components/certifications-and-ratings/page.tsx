@@ -20,15 +20,13 @@ export default function CertificationsAndRatings() {
     const splide = new Splide(splideRef.current, {
       perPage: 3,
       rewind: true,
+      drag: "free",
       gap: "2rem",
+      arrows: false,
       breakpoints: {
         1300: {
           perPage: 2, // tablet
           gap: "1rem",
-          arrows: false,
-        },
-        1000: {
-          arrows: false,
         },
         700: {
           perPage: 1, // mobile

@@ -9,11 +9,12 @@
 .heading {
   font-family: "GaretBold";
   color: var(--dark);
+  font-size: var(--text-xl);
 }
 
 .description {
   font-family: "Gotham";
-  font-size: var(--text-lg);
+  font-size: var(--text-md);
   color: var(--dark);
   text-align: center;
 }

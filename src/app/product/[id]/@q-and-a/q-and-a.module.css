@@ -2,7 +2,7 @@
   display: grid;
   align-items: center;
   justify-items: start;
-  padding: 70px 180px;
+  padding: 70px 520px;
   box-shadow: inset 0 -8px 8px -8px rgba(48, 48, 48, 0.3);
 }
 
@@ -28,27 +28,33 @@
 }
 
 .qaItem {
-  border-radius: 10px;
+  /* border-radius: 10px;/////////// */
   /* padding: 0 20px; */
   width: 100%;
-  font-size: var(--text-lg);
+  font-size: var(--text-md);
   background-color: var(--gray-lighter);
 }
 
 
 .itemContent {
-  background-color: var(--light);
-  border-bottom-left-radius: 10px;
-  border-bottom-right-radius: 10px;
-  border: 0.12rem solid;
+  background-color: var(--gray-lighter);
+  /* border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px; */
+  /* border: 0.12rem solid; */
   border-color: var(--dark);
   border-top: none;
   padding: 20px;
 }
 
+@media screen and (max-width: 1680px) {
+  .container {
+    padding: 40px 380px;
+  }
+}
+
 @media screen and (max-width: 1400px) {
   .container {
-    padding: 40px 80px;
+    padding: 40px 180px;
   }
 }
 
