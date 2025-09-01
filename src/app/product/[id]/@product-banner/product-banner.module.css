@@ -3,7 +3,7 @@
 }
 
 .productBannerHeading {
-  background-image: url("../../../../../public/images/pexels-pattvielma-1474993.jpg");
+  background-image: url("../../../../../public/images/aluminum-hero.png");
   /* background-color: rgb(80, 80, 80); */
   background-size: cover;
   background-position: center;
@@ -21,7 +21,7 @@
 .productBannerDescription {
   color: rgba(255, 255, 255, 0.877);
   font-family: "Gotham";
-  font-weight: bold;
+  /* font-weight: bold; */
   font-size: var(--text-md);
 }
 

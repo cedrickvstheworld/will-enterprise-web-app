@@ -23,20 +23,20 @@ export default function ProductBanner({
             dangerouslySetInnerHTML={{ __html: product.descriptionA }}
           />
           <div className={`mt-5 lg:mt-10 text-right md:text-left ${styles.bannerBtns}`}>
-            <button className="btnInfo">Get Custom Quote</button>
+            <button className="btnPrimary">Get Custom Quote</button>
           </div>
         </div>
         <div className={styles.productBannerFooter}>
           <div>
             <p>
               <span className="font-bold">Manufacturing Capacity:</span>&nbsp;
-              60,000 metric tons / month
+              120,000 metric tons / month
             </p>
           </div>
           <div className={styles.bannerFooterCertifications}>
             <p>
-              ISO9001 | ISO14001 | ISO45001 | ISO5001 | API5CT | BSI |FPC | ABS
-              | SNI | CNAS | CE EN10219
+              ISO9001 | IATF16949| ISO14001 | ISO45001 
+              | ISO50001 | ISET | CNAS | KSA
             </p>
             <FontAwesomeIcon icon={faCheck} size="2x" />
           </div>

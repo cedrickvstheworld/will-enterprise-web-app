@@ -201,7 +201,7 @@ export const SOLUTIONS: ISolutionItem[] = [
         name: "Aluminum",
         id: "74222625-6c02-4cc1-9c5b-d52b28e77083",
         descriptionA:
-          "Our STEEL product ranges includes steel coils, pipes, and beams, designed to meet stringent load-bearing and corrosion resistance requirements according to European, American or Chinese standards. Ideal for construction industry, oil and gas infrastructure, and manufacturing, our steel is certified, tested, and traceable—ensuring structural integrity and reliability at scale.",
+          "High-performance Aluminum products built to perform.",
         descriptionB:
           "Id corporis magni et consequatur harum 33 harum accusamus et quas autem. Ut quis nulla quo consequatur ipsam ea provident quam qui adipisci voluptatem hic aperiam dignissimos. Non blanditiis suscipit nam suscipit itaque qui optio sequi aut possimus unde id eligendi quia ut asperiores omnis?",
 
